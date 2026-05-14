@@ -1,0 +1,3 @@
+,train_accuracy,test_accuracy,test_balanced_accuracy,test_f1_macro
+Airline Delay Decision Tree,1.0,0.8115926892950391,0.8065408346675832,0.8066956452910024
+Tuned Airline Delay Decision Tree,0.8561096605744125,0.8456396866840731,0.8317667250416829,0.8378550785990141

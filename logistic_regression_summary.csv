@@ -1,0 +1,2 @@
+Model,Test Accuracy,Test Balanced Accuracy,Test F1 Macro,True Not Delayed,False Delayed,False Not Delayed,True Delayed
+Logistic Regression,0.8585037027659979,0.8460968284725836,0.8518403952433586,16914,1375,3096,10213
